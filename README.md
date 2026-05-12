@@ -45,6 +45,7 @@
 | [Scrapy](https://scrapy.org) | Python scraping framework | Open source |
 | [Apify](https://apify.com) | Cloud scraping platform | Free tier |
 | [Firecrawl](https://firecrawl.dev) | LLM-ready web scraping | Free tier |
+| [Haunt API](https://hauntapi.com) | URL + natural-language prompt to structured JSON, with MCP server | 100 requests/month |
 | [httpx](https://www.python-httpx.org/) | Async HTTP for Python | Open source |
 | [Puppeteer](https://pptr.dev) | Chrome automation | Open source |
 
