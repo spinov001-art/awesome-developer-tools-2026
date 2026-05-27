@@ -120,6 +120,7 @@
 |------|-------------|-----------|
 | [Warp](https://warp.dev) | Modern terminal | Free |
 | [Fig](https://fig.io) | Terminal autocomplete | Free |
+| [codex-profiles](https://github.com/Ducksss/codex-profiles) | Switch Codex CLI/Desktop accounts with isolated CODEX_HOME profiles | Open source |
 | [Charm](https://charm.sh) | TUI components for Go | Open source |
 | [Rich](https://github.com/Textualize/rich) | Rich text for Python CLI | Open source |
 | [fx](https://fx.wtf) | Terminal JSON viewer | Open source |
