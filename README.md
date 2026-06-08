@@ -89,6 +89,7 @@
 | [Neon](https://neon.tech) | Serverless Postgres | Free tier |
 | [PlanetScale](https://planetscale.com) | Serverless MySQL | Free tier |
 | [Turso](https://turso.tech) | Edge SQLite | Free tier |
+| [AI for Database](https://aifordatabase.com) | Natural language interface for databases. Query PostgreSQL, MySQL, MongoDB with plain English, build dashboards, trigger workflows. | Freemium |
 | [Drizzle ORM](https://orm.drizzle.team) | TypeScript ORM | Open source |
 | [DuckDB](https://duckdb.org) | In-process analytics | Open source |
 
