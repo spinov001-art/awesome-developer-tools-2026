@@ -25,6 +25,7 @@
 
 | Tool | Description | Free Tier |
 |------|-------------|-----------|
+| [Agent QA](https://github.com/vostride/agent-qa) | Agentic web and mobile QA through a CLI and MCP server | Free core |
 | [Ollama](https://ollama.ai) | Run LLMs locally | Unlimited |
 | [LM Studio](https://lmstudio.ai) | Desktop LLM client | Free |
 | [Hugging Face](https://huggingface.co) | Model hub + inference | Free tier |
