@@ -135,6 +135,7 @@
 | [Highlight.io](https://highlight.io) | Full-stack monitoring | Free tier |
 | [Checkly](https://checklyhq.com) | Synthetic monitoring | Free tier |
 | [Honeybadger](https://honeybadger.io) | Error & uptime monitoring | Free trial |
+| [NextReset](https://nextreset.ai/) | Source-linked Codex reset history and official AI incident tracking | Free |
 
 ---
 
