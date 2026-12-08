@@ -35,6 +35,7 @@
 | [Cursor](https://cursor.sh) | AI-first code editor | Free tier |
 | [Claude Code](https://claude.ai/claude-code) | AI coding agent in terminal | Via API |
 | [Pydantic AI](https://github.com/pydantic/pydantic-ai) | Production AI agent framework | Open source |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | Keyless docs MCP + Ed25519 prepaid spend-only API/MCP for virtual cards, eSIMs & gift cards | Free docs / Prepaid |
 
 ## Web Scraping
 
