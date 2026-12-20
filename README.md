@@ -29,6 +29,7 @@
 | [LM Studio](https://lmstudio.ai) | Desktop LLM client | Free |
 | [Hugging Face](https://huggingface.co) | Model hub + inference | Free tier |
 | [LiteLLM](https://github.com/BerriAI/litellm) | Universal LLM API proxy | Open source |
+| [ai-panel](https://github.com/ai-dashboad/ai-panel) | MIT-licensed self-hosted AI API gateway and token relay in Go (Kratos) and React, with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing | Open source |
 | [Langfuse](https://langfuse.com) | LLM observability | Free tier |
 | [Instructor](https://github.com/jxnl/instructor) | Structured LLM outputs | Open source |
 | [DSPy](https://github.com/stanfordnlp/dspy) | Programming—not prompting—LLMs | Open source |
