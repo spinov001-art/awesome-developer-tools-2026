@@ -135,6 +135,7 @@
 | [Highlight.io](https://highlight.io) | Full-stack monitoring | Free tier |
 | [Checkly](https://checklyhq.com) | Synthetic monitoring | Free tier |
 | [Honeybadger](https://honeybadger.io) | Error & uptime monitoring | Free trial |
+| [NeoMundi n8n connector](https://github.com/neomundi-io/n8n-nodes-neomundi) | Compare step-level observations across repeated n8n agent missions | Open-source connector and local replay |
 
 ---
 
